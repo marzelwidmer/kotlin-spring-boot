@@ -24,3 +24,4 @@ nbbuild/
 dist/
 nbdist/
 .nb-gradle/
+kls_database.db
